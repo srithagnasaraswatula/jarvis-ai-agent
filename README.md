@@ -11,3 +11,6 @@ A voice-enabled personal AI assistant built with **Base44** for task execution, 
 - **Voice Interaction:** Hands-free Voice Loop and Voice Reply (text-to-speech).
 - **Action Execution Log:** Tracks every command step in real time.
 - **Focus Timer & 2027 Goals:** Built-in Pomodoro timer and goal tracker.
+
+## Recent Updates
+- **Jan 2, 2027 — Voice Loop Echo Fix:** Paused `SpeechRecognition` during `SpeechSynthesis` playback and added echo filtering so J.A.R.V.I.S. no longer triggers commands on its own spoken replies.
