@@ -14,3 +14,5 @@ A voice-enabled personal AI assistant built with **Base44** for task execution, 
 
 ## Recent Updates
 - **Jan 2, 2027 — Voice Loop Echo Fix:** Paused `SpeechRecognition` during `SpeechSynthesis` playback and added echo filtering so J.A.R.V.I.S. no longer triggers commands on its own spoken replies.
+
+- **Jan 2, 2027 — Multi-User Personalization & Data Isolation:** Removed hardcoded developer names so J.A.R.V.I.S. dynamically greets each signed-in Google account by their own name, and scoped goals, chat history, and action logs strictly per user.
